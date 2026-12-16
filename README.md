@@ -69,7 +69,7 @@
 
 ---
 
-## 🗂️ Things I have built
+## 🛠️ Projects and coursework
 
 <p align="center"><a href="https://github.com/nahid-adnan/cp5633-database-modelling" title="cp5633-database-modelling"><img src="./assets/work/cp5633.svg" width="288" alt="cp5633-database-modelling: a 27-table wildlife rescue database in MySQL"></a><a href="https://github.com/nahid-adnan/statement-to-xero" title="statement-to-xero"><img src="./assets/work/statement-to-xero.svg" width="288" alt="statement-to-xero: PDF bank statements to a checked, Xero-ready CSV"></a><a href="https://github.com/nahid-adnan/naplan-qld-equity-dashboard" title="NAPLAN QLD equity dashboard"><img src="./assets/work/naplan.svg" width="288" alt="NAPLAN QLD equity dashboard"></a></p>
 <p align="center"><a href="https://github.com/nahid-adnan/Tasmania-short-stay-dashboard" title="Tasmania short-stay dashboard"><img src="./assets/work/tasmania.svg" width="288" alt="Tasmania short-stay dashboard"></a><a href="https://github.com/nahid-adnan/retail-sales-sql-r" title="Retail sales and customer baskets"><img src="./assets/work/retail.svg" width="288" alt="Retail sales and customer baskets"></a><a href="https://github.com/nahid-adnan/blue-v-red" title="blue-v-red"><img src="./assets/work/blue-v-red.svg" width="288" alt="blue-v-red"></a></p>
