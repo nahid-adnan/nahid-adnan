@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 268" width="300" height="268" role="img" aria-label="cp5633-database-modelling: a 27-table wildlife rescue database in MySQL">
+<defs>
+  <linearGradient id="bcp5633" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#08192A"/><stop offset="1" stop-color="#11293F"/>
+  </linearGradient>
+  <clipPath id="ccp5633"><path d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z"/></clipPath>
+</defs>
+<style>
+  text { font-family:'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+  .ttl { font-size:14.5px; font-weight:700; fill:#58A6FF; }
+  .desc { font-size:11px; fill:#A7C4D6; }
+  .chip { font-size:9.5px; font-weight:700; }
+  .vlab { font-size:9px; font-weight:700; }
+  .elab { font-size:7.5px; font-weight:700; letter-spacing:.3px; }
+  .fade { opacity:0; animation:fade .55s ease-out forwards; }
+  @keyframes fade { to { opacity:1; } }
+  .tile { opacity:0; animation:rise .65s cubic-bezier(.2,.7,.3,1) forwards; }
+  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+  .edge { fill:none; stroke:#58A6FF; stroke-width:2.5; stroke-linecap:round;
+           stroke-dasharray:90 768; animation:trace 4.5s linear infinite; }
+  @keyframes trace { from { stroke-dashoffset:858; } to { stroke-dashoffset:0; } }
+  .ch { opacity:0; animation:fade .5s ease-out .75s forwards; }
+  .ent { opacity:0; animation:fade .5s ease-out forwards; }
+  .rel { fill:none; stroke:#58A6FF; stroke-opacity:.8; stroke-width:1.3; stroke-linecap:round;
+         stroke-dasharray:60; stroke-dashoffset:60; animation:draw .9s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset:0; } }
+  .row { opacity:0; animation:row 4s ease-out infinite; }
+  @keyframes row { 0% {opacity:0} 12%,85% {opacity:1} 100% {opacity:0} }
+  .tick { stroke-dasharray:14; stroke-dashoffset:14; animation:tick 4s ease-out infinite; }
+  @keyframes tick { 0%,15% {stroke-dashoffset:14} 30%,85% {stroke-dashoffset:0} 100% {stroke-dashoffset:14} }
+  .nope { opacity:0; animation:nope 4s ease-out infinite; }
+  @keyframes nope { 0%,25% {opacity:0} 35%,85% {opacity:1} 100% {opacity:0} }
+</style>
+<g class="tile">
+  <path d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z" fill="url(#bcp5633)" stroke="#58A6FF" stroke-opacity=".3" stroke-width="1.6"/>
+  <g clip-path="url(#ccp5633)"><g transform="translate(70,45)">
+    <!-- ANIMAL entity -->
+    <g class="ent" style="animation-delay:.35s">
+      <rect x="0" y="0" width="56" height="38" rx="3" fill="#0D2236" stroke="#58A6FF" stroke-opacity=".7" stroke-width="1.2"/>
+      <rect x="0.6" y="0.6" width="54.8" height="11.4" rx="2.5" fill="#58A6FF" opacity=".22"/>
+      <text class="elab" x="28" y="8.9" text-anchor="middle" fill="#58A6FF">ANIMAL</text>
+      <circle cx="6.5" cy="19" r="2" fill="#FFD43B"/>
+      <rect x="11" y="17.5" width="30" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+      <rect x="11" y="24.5" width="38" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+      <rect x="11" y="31.5" width="24" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+    </g>
+    <!-- CENTRE entity -->
+    <g class="ent" style="animation-delay:.45s">
+      <rect x="104" y="0" width="56" height="38" rx="3" fill="#0D2236" stroke="#58A6FF" stroke-opacity=".7" stroke-width="1.2"/>
+      <rect x="104.6" y="0.6" width="54.8" height="11.4" rx="2.5" fill="#58A6FF" opacity=".22"/>
+      <text class="elab" x="132" y="8.9" text-anchor="middle" fill="#58A6FF">CENTRE</text>
+      <circle cx="110.5" cy="19" r="2" fill="#FFD43B"/>
+      <rect x="115" y="17.5" width="34" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+      <rect x="115" y="24.5" width="26" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+      <rect x="115" y="31.5" width="36" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+    </g>
+    <!-- TRANSFER bridge entity -->
+    <g class="ent" style="animation-delay:.55s">
+      <rect x="50" y="49" width="60" height="31" rx="3" fill="#0D2236" stroke="#58A6FF" stroke-opacity=".7" stroke-width="1.2"/>
+      <rect x="50.6" y="49.6" width="58.8" height="11.4" rx="2.5" fill="#58A6FF" opacity=".22"/>
+      <text class="elab" x="80" y="57.9" text-anchor="middle" fill="#58A6FF">TRANSFER</text>
+      <circle cx="56.5" cy="67.5" r="1.8" fill="none" stroke="#58A6FF" stroke-width="1.1"/>
+      <rect x="61" y="66" width="26" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+      <circle cx="56.5" cy="74" r="1.8" fill="none" stroke="#58A6FF" stroke-width="1.1"/>
+      <rect x="61" y="72.5" width="34" height="3" rx="1.5" fill="#A7C4D6" opacity=".55"/>
+    </g>
+    <!-- one-to-many relationships, crow's foot at TRANSFER -->
+    <path class="rel" style="animation-delay:.8s" d="M28 38 V64.5 H50"/>
+    <path class="rel" style="animation-delay:.8s" d="M132 38 V64.5 H110"/>
+    <path class="rel" style="animation-delay:1.3s" d="M24 42.5 H32 M24 45.5 H32 M128 42.5 H136 M128 45.5 H136"/>
+    <path class="rel" style="animation-delay:1.3s" d="M44 64.5 L50 60 M44 64.5 L50 69 M41.5 60.5 V68.5 M116 64.5 L110 60 M116 64.5 L110 69 M118.5 60.5 V68.5"/>
+    <!-- CHECK constraint: a valid row passes, an invalid row is rejected -->
+    <g class="ent" style="animation-delay:1s">
+      <text class="elab" x="80" y="8" text-anchor="middle" fill="#FFD43B">CHECK</text>
+    </g>
+    <g class="row" style="animation-delay:1.2s"><rect x="62" y="13" width="26" height="7" rx="2" fill="#13304A"/><path class="tick" d="M91 16.5 L93.5 19 L98 14" fill="none" stroke="#3FB950" stroke-width="2" stroke-linecap="round" style="animation-delay:1.2s"/></g>
+    <g class="row" style="animation-delay:1.6s"><rect x="62" y="25" width="26" height="7" rx="2" fill="#13304A"/><path class="nope" d="M91.5 25 L97.5 31 M97.5 25 L91.5 31" fill="none" stroke="#F0544F" stroke-width="2" stroke-linecap="round" style="animation-delay:1.6s"/></g>
+  </g></g>
+  <text class="ttl fade" x="150.0" y="145" text-anchor="middle" style="animation-delay:.3s">cp5633-database</text><text class="ttl fade" x="150.0" y="164" text-anchor="middle" style="animation-delay:.3s">-modelling</text><text class="desc fade" x="150.0" y="187" text-anchor="middle" style="animation-delay:0.45s">27-table wildlife rescue database.</text><text class="desc fade" x="150.0" y="202" text-anchor="middle" style="animation-delay:0.53s">CHECKs and triggers reject bad rows.</text><g class="ch"><rect x="92.8" y="223" width="40.0" height="18" rx="4" fill="#00758F"/><text class="chip" x="112.8" y="235.5" text-anchor="middle" fill="#fff">MySQL</text></g><g class="ch"><rect x="138.8" y="223" width="31.2" height="18" rx="4" fill="#E03131"/><text class="chip" x="154.4" y="235.5" text-anchor="middle" fill="#fff">SQL</text></g><g class="ch"><rect x="176.0" y="223" width="31.2" height="18" rx="4" fill="#6E40C9"/><text class="chip" x="191.6" y="235.5" text-anchor="middle" fill="#fff">ERD</text></g>
+  <path class="edge" d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z"/>
+</g>
+</svg>
