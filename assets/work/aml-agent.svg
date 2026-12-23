@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 268" width="300" height="268" role="img" aria-label="AML alert review agent in Python: the agent prepares 34 made-up bank cases and a person decides">
+<defs>
+  <linearGradient id="baml" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B0510"/><stop offset="1" stop-color="#2C0F28"/>
+  </linearGradient>
+  <clipPath id="caml"><path d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z"/></clipPath>
+</defs>
+<style>
+  text { font-family:'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+  .ttl { font-size:14.5px; font-weight:700; fill:#FF6FB9; }
+  .desc { font-size:11px; fill:#E3C3D8; }
+  .chip { font-size:9.5px; font-weight:700; }
+  .vlab { font-size:9px; font-weight:700; }
+  .fade { opacity:0; animation:fade .55s ease-out forwards; }
+  @keyframes fade { to { opacity:1; } }
+  .tile { opacity:0; animation:rise .65s cubic-bezier(.2,.7,.3,1) forwards; }
+  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+  .edge { fill:none; stroke:#FF6FB9; stroke-width:2.5; stroke-linecap:round;
+           stroke-dasharray:90 768; animation:trace 4.5s linear infinite; }
+  @keyframes trace { from { stroke-dashoffset:858; } to { stroke-dashoffset:0; } }
+  .ch { opacity:0; animation:fade .5s ease-out .75s forwards; }
+  .strand { fill:none; stroke-width:4; stroke-dasharray:1; stroke-dashoffset:1; animation:draw 5.0s cubic-bezier(.3,.6,.3,1) infinite; }
+  @keyframes draw { 0% { stroke-dashoffset:1; opacity:1; } 26%,86% { stroke-dashoffset:0; opacity:1; } 96% { stroke-dashoffset:0; opacity:0; } 97%,100% { stroke-dashoffset:1; opacity:0; } }
+  .net { opacity:0; animation:net 5.0s ease-out infinite; }
+  @keyframes net { 0%,30% { opacity:0; } 38%,86% { opacity:1; } 96%,100% { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) { .tile,.fade,.ch,.strand,.net,.edge { animation:none; opacity:1; } .strand { stroke-dashoffset:0; } }
+</style>
+<g class="tile">
+  <path d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z" fill="url(#baml)" stroke="#FF6FB9" stroke-opacity=".35" stroke-width="1.6"/>
+  <g clip-path="url(#caml)">
+    <text class="vlab" x="91" y="36" text-anchor="middle" fill="#E3C3D8">ALERT</text>
+    <text class="vlab" x="150" y="36" text-anchor="middle" fill="#E3C3D8">AGENT</text>
+    <text class="vlab" x="209" y="36" text-anchor="middle" fill="#E3C3D8">PERSON</text>
+    <path class="strand" pathLength="1" d="M91 46.0C120 46.0 121 43.5 150 43.5S180 47.0 209 47.0" stroke="#D63A92" style="animation-delay:0.00s"/>
+    <path class="strand" pathLength="1" d="M91 52.2C120 52.2 121 49.1 150 49.1S180 53.0 209 53.0" stroke="#D63A92" style="animation-delay:0.06s"/>
+    <path class="strand" pathLength="1" d="M91 58.4C120 58.4 121 54.7 150 54.7S180 59.0 209 59.0" stroke="#D63A92" style="animation-delay:0.12s"/>
+    <path class="strand" pathLength="1" d="M91 70.8C120 70.8 121 60.3 150 60.3S180 65.0 209 65.0" stroke="#D63A92" style="animation-delay:0.18s"/>
+    <path class="strand" pathLength="1" d="M91 77.0C120 77.0 121 65.9 150 65.9S180 71.0 209 71.0" stroke="#D63A92" style="animation-delay:0.24s"/>
+    <path class="strand" pathLength="1" d="M91 89.4C120 89.4 121 71.5 150 71.5S180 77.0 209 77.0" stroke="#D63A92" style="animation-delay:0.30s"/>
+    <path class="strand" pathLength="1" d="M91 64.6C120 64.6 121 82.6 150 82.6S180 83.0 209 83.0" stroke="#FF6FB9" style="animation-delay:0.36s"/>
+    <path class="strand" pathLength="1" d="M91 95.6C120 95.6 121 88.2 150 88.2S180 89.0 209 89.0" stroke="#FF6FB9" style="animation-delay:0.42s"/>
+    <path class="strand" pathLength="1" d="M91 83.2C120 83.2 121 99.3 150 99.3S180 95.0 209 95.0" stroke="#FFB3DB" style="animation-delay:0.48s"/>
+    <path d="M91 42V100M150 40V102M209 43V99" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <g class="net"><rect x="93" y="107" width="114" height="16" rx="8" fill="#3B1233" stroke="#FFB3DB" stroke-opacity=".8" stroke-width="1"/><text class="vlab" x="150" y="118.2" text-anchor="middle" fill="#FFB3DB">34 CASES PREPARED</text></g>
+  </g>
+  <text class="ttl fade" x="150" y="145" text-anchor="middle" style="animation-delay:.3s">AML alert</text>
+  <text class="ttl fade" x="150" y="164" text-anchor="middle" style="animation-delay:.3s">review agent</text>
+  <text class="desc fade" x="150" y="187" text-anchor="middle" style="animation-delay:.45s">The agent prepares the case.</text>
+  <text class="desc fade" x="150" y="202" text-anchor="middle" style="animation-delay:.53s">A person decides.</text>
+  <g class="ch"><rect x="93" y="223" width="44" height="18" rx="4" fill="#3776AB"/><text class="chip" x="115" y="235.5" text-anchor="middle" fill="#fff">Python</text></g>
+  <g class="ch"><rect x="143" y="223" width="64" height="18" rx="4" fill="#B0307F"/><text class="chip" x="175" y="235.5" text-anchor="middle" fill="#fff">scikit-learn</text></g>
+  <path class="edge" d="M 7 134 L 78.5 10 L 221.5 10 L 293 134 L 221.5 258 L 78.5 258 Z"/>
+</g>
+</svg>
